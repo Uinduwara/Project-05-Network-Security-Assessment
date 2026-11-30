@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE nmaprun>
+<?xml-stylesheet href="file:///usr/share/nmap/nmap.xsl" type="text/xsl"?>
+<!-- Nmap 7.95 scan initiated Sun Nov 29 09:15:49 2026 as: /usr/lib/nmap/nmap -sU -sV -p 53,67,68,123,161,5353 -oA scans/08-ubuntu-udp-scan 192.168.60.4 -->
+<nmaprun scanner="nmap" args="/usr/lib/nmap/nmap -sU -sV -p 53,67,68,123,161,5353 -oA scans/08-ubuntu-udp-scan 192.168.60.4" start="1795961749" startstr="Sun Nov 29 09:15:49 2026" version="7.95" xmloutputversion="1.05">
+<scaninfo type="udp" protocol="udp" numservices="6" services="53,67-68,123,161,5353"/>
+<verbose level="0"/>
+<debugging level="0"/>
+<hosthint><status state="up" reason="arp-response" reason_ttl="0"/>
+<address addr="192.168.60.4" addrtype="ipv4"/>
+<address addr="08:00:27:66:64:1F" addrtype="mac" vendor="PCS Systemtechnik/Oracle VirtualBox virtual NIC"/>
+<hostnames>
+</hostnames>
+</hosthint>
+<host starttime="1795961756" endtime="1795961862"><status state="up" reason="arp-response" reason_ttl="0"/>
+<address addr="192.168.60.4" addrtype="ipv4"/>
+<address addr="08:00:27:66:64:1F" addrtype="mac" vendor="PCS Systemtechnik/Oracle VirtualBox virtual NIC"/>
+<hostnames>
+</hostnames>
+<ports><port protocol="udp" portid="53"><state state="closed" reason="port-unreach" reason_ttl="64"/><service name="domain" method="table" conf="3"/></port>
+<port protocol="udp" portid="67"><state state="closed" reason="port-unreach" reason_ttl="64"/><service name="dhcps" method="table" conf="3"/></port>
+<port protocol="udp" portid="68"><state state="closed" reason="port-unreach" reason_ttl="64"/><service name="dhcpc" method="table" conf="3"/></port>
+<port protocol="udp" portid="123"><state state="closed" reason="port-unreach" reason_ttl="64"/><service name="ntp" method="table" conf="3"/></port>
+<port protocol="udp" portid="161"><state state="closed" reason="port-unreach" reason_ttl="64"/><service name="snmp" method="table" conf="3"/></port>
+<port protocol="udp" portid="5353"><state state="open|filtered" reason="no-response" reason_ttl="0"/><service name="zeroconf" method="table" conf="3"/></port>
+</ports>
+<times srtt="15878" rttvar="16641" to="100000"/>
+</host>
+<runstats><finished time="1795961862" timestr="Sun Nov 29 09:17:42 2026" summary="Nmap done at Sun Nov 29 09:17:42 2026; 1 IP address (1 host up) scanned in 112.87 seconds" elapsed="112.87" exit="success"/><hosts up="1" down="0" total="1"/>
+</runstats>
+</nmaprun>

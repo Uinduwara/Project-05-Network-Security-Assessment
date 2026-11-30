@@ -1,0 +1,9 @@
+# Nmap 7.95 scan initiated Sun Nov 29 08:12:49 2026 as: /usr/lib/nmap/nmap --privileged -sT -p 1-1000,7070 -oA scans/04-windows-connect-scan 192.168.60.1
+Nmap scan report for 192.168.60.1
+Host is up (0.00096s latency).
+Not shown: 1000 filtered tcp ports (no-response)
+PORT     STATE SERVICE
+7070/tcp open  realserver
+MAC Address: 0A:00:27:00:00:03 (Unknown)
+
+# Nmap done at Sun Nov 29 08:13:06 2026 -- 1 IP address (1 host up) scanned in 17.74 seconds

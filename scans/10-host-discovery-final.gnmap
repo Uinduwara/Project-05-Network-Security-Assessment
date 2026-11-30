@@ -1,0 +1,5 @@
+# Nmap 7.95 scan initiated Sun Nov 29 13:13:09 2026 as: /usr/lib/nmap/nmap -sn -oA scans/10-host-discovery-final 192.168.60.0/24
+Host: 192.168.60.1 ()	Status: Up
+Host: 192.168.60.2 ()	Status: Up
+Host: 192.168.60.3 ()	Status: Up
+# Nmap done at Sun Nov 29 13:13:25 2026 -- 256 IP addresses (3 hosts up) scanned in 15.34 seconds

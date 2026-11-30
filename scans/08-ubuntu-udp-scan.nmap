@@ -1,0 +1,15 @@
+# Nmap 7.95 scan initiated Sun Nov 29 09:15:49 2026 as: /usr/lib/nmap/nmap -sU -sV -p 53,67,68,123,161,5353 -oA scans/08-ubuntu-udp-scan 192.168.60.4
+Nmap scan report for 192.168.60.4
+Host is up (0.016s latency).
+
+PORT     STATE         SERVICE  VERSION
+53/udp   closed        domain
+67/udp   closed        dhcps
+68/udp   closed        dhcpc
+123/udp  closed        ntp
+161/udp  closed        snmp
+5353/udp open|filtered zeroconf
+MAC Address: 08:00:27:66:64:1F (PCS Systemtechnik/Oracle VirtualBox virtual NIC)
+
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+# Nmap done at Sun Nov 29 09:17:42 2026 -- 1 IP address (1 host up) scanned in 112.87 seconds

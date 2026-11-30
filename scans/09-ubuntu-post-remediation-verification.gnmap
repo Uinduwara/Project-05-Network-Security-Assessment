@@ -1,0 +1,4 @@
+# Nmap 7.95 scan initiated Sun Nov 29 09:27:53 2026 as: /usr/lib/nmap/nmap -sS -sV --script=http-headers -p 22,80,135,445 -Pn -oA scans/09-ubuntu-post-remediation-verification 192.168.60.4
+Host: 192.168.60.4 ()	Status: Up
+Host: 192.168.60.4 ()	Ports: 22/open/tcp//ssh//OpenSSH 9.6p1 Ubuntu 3ubuntu13.20 (Ubuntu Linux; protocol 2.0)/, 80/open/tcp//http//Apache httpd/, 135/filtered/tcp//msrpc///, 445/filtered/tcp//microsoft-ds///
+# Nmap done at Sun Nov 29 09:28:07 2026 -- 1 IP address (1 host up) scanned in 14.31 seconds

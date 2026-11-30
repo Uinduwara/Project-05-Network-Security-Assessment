@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE nmaprun>
+<?xml-stylesheet href="file:///usr/share/nmap/nmap.xsl" type="text/xsl"?>
+<!-- Nmap 7.95 scan initiated Sun Nov 29 09:27:53 2026 as: /usr/lib/nmap/nmap -sS -sV -&#45;script=http-headers -p 22,80,135,445 -Pn -oA scans/09-ubuntu-post-remediation-verification 192.168.60.4 -->
+<nmaprun scanner="nmap" args="/usr/lib/nmap/nmap -sS -sV -&#45;script=http-headers -p 22,80,135,445 -Pn -oA scans/09-ubuntu-post-remediation-verification 192.168.60.4" start="1795962473" startstr="Sun Nov 29 09:27:53 2026" version="7.95" xmloutputversion="1.05">
+<scaninfo type="syn" protocol="tcp" numservices="4" services="22,80,135,445"/>
+<verbose level="0"/>
+<debugging level="0"/>
+<hosthint><status state="up" reason="arp-response" reason_ttl="0"/>
+<address addr="192.168.60.4" addrtype="ipv4"/>
+<address addr="08:00:27:66:64:1F" addrtype="mac" vendor="PCS Systemtechnik/Oracle VirtualBox virtual NIC"/>
+<hostnames>
+</hostnames>
+</hosthint>
+<host starttime="1795962480" endtime="1795962487"><status state="up" reason="arp-response" reason_ttl="0"/>
+<address addr="192.168.60.4" addrtype="ipv4"/>
+<address addr="08:00:27:66:64:1F" addrtype="mac" vendor="PCS Systemtechnik/Oracle VirtualBox virtual NIC"/>
+<hostnames>
+</hostnames>
+<ports><port protocol="tcp" portid="22"><state state="open" reason="syn-ack" reason_ttl="64"/><service name="ssh" product="OpenSSH" version="9.6p1 Ubuntu 3ubuntu13.20" extrainfo="Ubuntu Linux; protocol 2.0" ostype="Linux" method="probed" conf="10"><cpe>cpe:/a:openbsd:openssh:9.6p1</cpe><cpe>cpe:/o:linux:linux_kernel</cpe></service></port>
+<port protocol="tcp" portid="80"><state state="open" reason="syn-ack" reason_ttl="64"/><service name="http" product="Apache httpd" method="probed" conf="10"><cpe>cpe:/a:apache:http_server</cpe></service><script id="http-headers" output="&#xa;  Date: Sun, 29 Nov 2026 14:28:07 GMT&#xa;  Server: Apache&#xa;  X-Frame-Options: DENY&#xa;  X-Content-Type-Options: nosniff&#xa;  Referrer-Policy: no-referrer&#xa;  Last-Modified: Sun, 29 Nov 2026 13:28:47 GMT&#xa;  ETag: &quot;29af-6616a45e3d07c&quot;&#xa;  Accept-Ranges: bytes&#xa;  Content-Length: 10671&#xa;  Vary: Accept-Encoding&#xa;  Connection: close&#xa;  Content-Type: text/html&#xa;  &#xa;  (Request type: HEAD)&#xa;"/><script id="http-server-header" output="Apache"><elem>Apache</elem>
+</script></port>
+<port protocol="tcp" portid="135"><state state="filtered" reason="no-response" reason_ttl="0"/><service name="msrpc" method="table" conf="3"/></port>
+<port protocol="tcp" portid="445"><state state="filtered" reason="no-response" reason_ttl="0"/><service name="microsoft-ds" method="table" conf="3"/></port>
+</ports>
+<times srtt="1809" rttvar="3394" to="100000"/>
+</host>
+<runstats><finished time="1795962487" timestr="Sun Nov 29 09:28:07 2026" summary="Nmap done at Sun Nov 29 09:28:07 2026; 1 IP address (1 host up) scanned in 14.31 seconds" elapsed="14.31" exit="success"/><hosts up="1" down="0" total="1"/>
+</runstats>
+</nmaprun>

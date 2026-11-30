@@ -1,0 +1,9 @@
+# Nmap 7.95 scan initiated Sun Nov 29 07:01:36 2026 as: /usr/lib/nmap/nmap -sS -v -oA scans/02-ubuntu-syn-scan 192.168.60.4
+Nmap scan report for 192.168.60.4
+Host is up (0.0034s latency).
+All 1000 scanned ports on 192.168.60.4 are in ignored states.
+Not shown: 1000 closed tcp ports (reset)
+MAC Address: 08:00:27:66:64:1F (PCS Systemtechnik/Oracle VirtualBox virtual NIC)
+
+Read data files from: /usr/share/nmap
+# Nmap done at Sun Nov 29 07:01:43 2026 -- 1 IP address (1 host up) scanned in 7.01 seconds

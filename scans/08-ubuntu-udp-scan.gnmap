@@ -1,0 +1,4 @@
+# Nmap 7.95 scan initiated Sun Nov 29 09:15:49 2026 as: /usr/lib/nmap/nmap -sU -sV -p 53,67,68,123,161,5353 -oA scans/08-ubuntu-udp-scan 192.168.60.4
+Host: 192.168.60.4 ()	Status: Up
+Host: 192.168.60.4 ()	Ports: 53/closed/udp//domain///, 67/closed/udp//dhcps///, 68/closed/udp//dhcpc///, 123/closed/udp//ntp///, 161/closed/udp//snmp///, 5353/open|filtered/udp//zeroconf///
+# Nmap done at Sun Nov 29 09:17:42 2026 -- 1 IP address (1 host up) scanned in 112.87 seconds

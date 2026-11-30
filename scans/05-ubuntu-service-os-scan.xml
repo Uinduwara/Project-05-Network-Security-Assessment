@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE nmaprun>
+<?xml-stylesheet href="file:///usr/share/nmap/nmap.xsl" type="text/xsl"?>
+<!-- Nmap 7.95 scan initiated Sun Nov 29 08:31:26 2026 as: /usr/lib/nmap/nmap -sS -sV -O -p 1-1000 -oA scans/05-ubuntu-service-os-scan 192.168.60.4 -->
+<nmaprun scanner="nmap" args="/usr/lib/nmap/nmap -sS -sV -O -p 1-1000 -oA scans/05-ubuntu-service-os-scan 192.168.60.4" start="1795959086" startstr="Sun Nov 29 08:31:26 2026" version="7.95" xmloutputversion="1.05">
+<scaninfo type="syn" protocol="tcp" numservices="1000" services="1-1000"/>
+<verbose level="0"/>
+<debugging level="0"/>
+<hosthint><status state="up" reason="arp-response" reason_ttl="0"/>
+<address addr="192.168.60.4" addrtype="ipv4"/>
+<address addr="08:00:27:66:64:1F" addrtype="mac" vendor="PCS Systemtechnik/Oracle VirtualBox virtual NIC"/>
+<hostnames>
+</hostnames>
+</hosthint>
+<host starttime="1795959093" endtime="1795959101"><status state="up" reason="arp-response" reason_ttl="0"/>
+<address addr="192.168.60.4" addrtype="ipv4"/>
+<address addr="08:00:27:66:64:1F" addrtype="mac" vendor="PCS Systemtechnik/Oracle VirtualBox virtual NIC"/>
+<hostnames>
+</hostnames>
+<ports><extraports state="closed" count="998">
+<extrareasons reason="reset" count="998" proto="tcp" ports="1-21,23-79,81-1000"/>
+</extraports>
+<port protocol="tcp" portid="22"><state state="open" reason="syn-ack" reason_ttl="64"/><service name="ssh" product="OpenSSH" version="9.6p1 Ubuntu 3ubuntu13.20" extrainfo="Ubuntu Linux; protocol 2.0" ostype="Linux" method="probed" conf="10"><cpe>cpe:/a:openbsd:openssh:9.6p1</cpe><cpe>cpe:/o:linux:linux_kernel</cpe></service></port>
+<port protocol="tcp" portid="80"><state state="open" reason="syn-ack" reason_ttl="64"/><service name="http" product="Apache httpd" version="2.4.58" extrainfo="(Ubuntu)" method="probed" conf="10"><cpe>cpe:/a:apache:http_server:2.4.58</cpe></service></port>
+</ports>
+<os><portused state="open" proto="tcp" portid="22"/>
+<portused state="closed" proto="tcp" portid="1"/>
+<portused state="closed" proto="udp" portid="43061"/>
+<osmatch name="Linux 4.15 - 5.19" accuracy="100" line="70534">
+<osclass type="general purpose" vendor="Linux" osfamily="Linux" osgen="4.X" accuracy="100"><cpe>cpe:/o:linux:linux_kernel:4</cpe></osclass>
+<osclass type="general purpose" vendor="Linux" osfamily="Linux" osgen="5.X" accuracy="100"><cpe>cpe:/o:linux:linux_kernel:5</cpe></osclass>
+</osmatch>
+<osmatch name="OpenWrt 21.02 (Linux 5.4)" accuracy="100" line="72530">
+<osclass type="general purpose" vendor="Linux" osfamily="Linux" osgen="5.X" accuracy="100"><cpe>cpe:/o:linux:linux_kernel:5.4</cpe></osclass>
+</osmatch>
+<osmatch name="MikroTik RouterOS 7.2 - 7.5 (Linux 5.6.3)" accuracy="100" line="91792">
+<osclass type="router" vendor="MikroTik" osfamily="RouterOS" osgen="7.X" accuracy="100"><cpe>cpe:/o:mikrotik:routeros:7</cpe></osclass>
+<osclass type="router" vendor="Linux" osfamily="Linux" osgen="5.X" accuracy="100"><cpe>cpe:/o:linux:linux_kernel:5.6.3</cpe></osclass>
+</osmatch>
+</os>
+<uptime seconds="3379822" lastboot="Wed Oct 21 06:41:19 2026"/>
+<distance value="1"/>
+<tcpsequence index="257" difficulty="Good luck!" values="1F4B696,EAA7FEF6,93749088,422C932C,9D55C185,CE92E3F9"/>
+<ipidsequence class="All zeros" values="0,0,0,0,0,0"/>
+<tcptssequence class="1000HZ" values="C973F94F,C973F9B4,C973FA19,C973FA7E,C973FAE3,C973FB48"/>
+<times srtt="2311" rttvar="714" to="100000"/>
+</host>
+<runstats><finished time="1795959101" timestr="Sun Nov 29 08:31:41 2026" summary="Nmap done at Sun Nov 29 08:31:41 2026; 1 IP address (1 host up) scanned in 14.96 seconds" elapsed="14.96" exit="success"/><hosts up="1" down="0" total="1"/>
+</runstats>
+</nmaprun>

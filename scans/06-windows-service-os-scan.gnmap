@@ -1,0 +1,4 @@
+# Nmap 7.95 scan initiated Sun Nov 29 08:33:28 2026 as: /usr/lib/nmap/nmap -sS -sV -O -p 7070,135,139,445 -oA scans/06-windows-service-os-scan 192.168.60.1
+Host: 192.168.60.1 ()	Status: Up
+Host: 192.168.60.1 ()	Ports: 135/filtered/tcp//msrpc///, 139/filtered/tcp//netbios-ssn///, 445/filtered/tcp//microsoft-ds///, 7070/open/tcp//ssl|realserver?///	Seq Index: 253	IP ID Seq: Incremental
+# Nmap done at Sun Nov 29 08:33:52 2026 -- 1 IP address (1 host up) scanned in 24.09 seconds

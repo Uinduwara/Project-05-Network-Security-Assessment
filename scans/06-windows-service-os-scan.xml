@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE nmaprun>
+<?xml-stylesheet href="file:///usr/share/nmap/nmap.xsl" type="text/xsl"?>
+<!-- Nmap 7.95 scan initiated Sun Nov 29 08:33:28 2026 as: /usr/lib/nmap/nmap -sS -sV -O -p 7070,135,139,445 -oA scans/06-windows-service-os-scan 192.168.60.1 -->
+<nmaprun scanner="nmap" args="/usr/lib/nmap/nmap -sS -sV -O -p 7070,135,139,445 -oA scans/06-windows-service-os-scan 192.168.60.1" start="1795959208" startstr="Sun Nov 29 08:33:28 2026" version="7.95" xmloutputversion="1.05">
+<scaninfo type="syn" protocol="tcp" numservices="4" services="135,139,445,7070"/>
+<verbose level="0"/>
+<debugging level="0"/>
+<hosthint><status state="up" reason="arp-response" reason_ttl="0"/>
+<address addr="192.168.60.1" addrtype="ipv4"/>
+<address addr="0A:00:27:00:00:03" addrtype="mac"/>
+<hostnames>
+</hostnames>
+</hosthint>
+<host starttime="1795959215" endtime="1795959232"><status state="up" reason="arp-response" reason_ttl="0"/>
+<address addr="192.168.60.1" addrtype="ipv4"/>
+<address addr="0A:00:27:00:00:03" addrtype="mac"/>
+<hostnames>
+</hostnames>
+<ports><port protocol="tcp" portid="135"><state state="filtered" reason="no-response" reason_ttl="0"/><service name="msrpc" method="table" conf="3"/></port>
+<port protocol="tcp" portid="139"><state state="filtered" reason="no-response" reason_ttl="0"/><service name="netbios-ssn" method="table" conf="3"/></port>
+<port protocol="tcp" portid="445"><state state="filtered" reason="no-response" reason_ttl="0"/><service name="microsoft-ds" method="table" conf="3"/></port>
+<port protocol="tcp" portid="7070"><state state="open" reason="syn-ack" reason_ttl="128"/><service name="realserver" tunnel="ssl" method="table" conf="3"/></port>
+</ports>
+<os><portused state="open" proto="tcp" portid="7070"/>
+<osmatch name="Microsoft Windows 11 21H2" accuracy="91" line="75497">
+<osclass type="general purpose" vendor="Microsoft" osfamily="Windows" osgen="11" accuracy="91"><cpe>cpe:/o:microsoft:windows_11</cpe></osclass>
+</osmatch>
+<osmatch name="FreeBSD 6.2-RELEASE" accuracy="88" line="29729">
+<osclass type="general purpose" vendor="FreeBSD" osfamily="FreeBSD" osgen="6.X" accuracy="88"><cpe>cpe:/o:freebsd:freebsd:6.2</cpe></osclass>
+</osmatch>
+<osmatch name="Microsoft Windows 10" accuracy="86" line="74394">
+<osclass type="general purpose" vendor="Microsoft" osfamily="Windows" osgen="10" accuracy="86"><cpe>cpe:/o:microsoft:windows_10</cpe></osclass>
+</osmatch>
+<osmatch name="Microsoft Windows Server 2008 or 2008 Beta 3" accuracy="85" line="80082">
+<osclass type="general purpose" vendor="Microsoft" osfamily="Windows" osgen="2008" accuracy="85"><cpe>cpe:/o:microsoft:windows_server_2008::beta3</cpe><cpe>cpe:/o:microsoft:windows_server_2008</cpe></osclass>
+</osmatch>
+<osmatch name="Microsoft Windows 10 1607" accuracy="85" line="74770">
+<osclass type="general purpose" vendor="Microsoft" osfamily="Windows" osgen="10" accuracy="85"><cpe>cpe:/o:microsoft:windows_10</cpe></osclass>
+</osmatch>
+</os>
+<uptime seconds="151054" lastboot="Fri Nov 27 14:36:18 2026"/>
+<distance value="1"/>
+<tcpsequence index="253" difficulty="Good luck!" values="C335E992,84DB0161,E9DFACA2,2324E030,81157053,3B97B699"/>
+<ipidsequence class="Incremental" values="5E67,5E68,5E69,5E6A,5E6B,5E6C"/>
+<tcptssequence class="1000HZ" values="900DFDD,900E042,900E0A8,900E10E,900E172,900E1D6"/>
+<times srtt="1071" rttvar="193" to="100000"/>
+</host>
+<runstats><finished time="1795959232" timestr="Sun Nov 29 08:33:52 2026" summary="Nmap done at Sun Nov 29 08:33:52 2026; 1 IP address (1 host up) scanned in 24.09 seconds" elapsed="24.09" exit="success"/><hosts up="1" down="0" total="1"/>
+</runstats>
+</nmaprun>

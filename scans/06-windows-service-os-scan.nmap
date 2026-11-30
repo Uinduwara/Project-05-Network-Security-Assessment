@@ -1,0 +1,20 @@
+# Nmap 7.95 scan initiated Sun Nov 29 08:33:28 2026 as: /usr/lib/nmap/nmap -sS -sV -O -p 7070,135,139,445 -oA scans/06-windows-service-os-scan 192.168.60.1
+Nmap scan report for 192.168.60.1
+Host is up (0.0011s latency).
+
+PORT     STATE    SERVICE         VERSION
+135/tcp  filtered msrpc
+139/tcp  filtered netbios-ssn
+445/tcp  filtered microsoft-ds
+7070/tcp open     ssl/realserver?
+MAC Address: 0A:00:27:00:00:03 (Unknown)
+Warning: OSScan results may be unreliable because we could not find at least 1 open and 1 closed port
+Device type: general purpose
+Running (JUST GUESSING): Microsoft Windows 11|10|2008 (91%), FreeBSD 6.X (88%)
+OS CPE: cpe:/o:microsoft:windows_11 cpe:/o:freebsd:freebsd:6.2 cpe:/o:microsoft:windows_10 cpe:/o:microsoft:windows_server_2008::beta3 cpe:/o:microsoft:windows_server_2008
+Aggressive OS guesses: Microsoft Windows 11 21H2 (91%), FreeBSD 6.2-RELEASE (88%), Microsoft Windows 10 (86%), Microsoft Windows Server 2008 or 2008 Beta 3 (85%), Microsoft Windows 10 1607 (85%)
+No exact OS matches for host (test conditions non-ideal).
+Network Distance: 1 hop
+
+OS and Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+# Nmap done at Sun Nov 29 08:33:52 2026 -- 1 IP address (1 host up) scanned in 24.09 seconds

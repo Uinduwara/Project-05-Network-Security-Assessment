@@ -1,0 +1,4 @@
+# Nmap 7.95 scan initiated Sun Nov 29 13:38:39 2026 as: /usr/lib/nmap/nmap -Pn -sT -p 7070 --reason -oA scans/14-windows-anydesk-verification 192.168.60.1
+Host: 192.168.60.1 ()	Status: Up
+Host: 192.168.60.1 ()	Ports: 7070/open/tcp//realserver///
+# Nmap done at Sun Nov 29 13:38:46 2026 -- 1 IP address (1 host up) scanned in 6.60 seconds

@@ -1,0 +1,14 @@
+# Microsoft Word temporary files
+~$*.docx
+
+# Operating system files
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# VS Code local settings
+.vscode/
+
+# Sensitive environment files
+.env
+.env.*

@@ -1,0 +1,8 @@
+# Nmap 7.95 scan initiated Sun Nov 29 13:38:39 2026 as: /usr/lib/nmap/nmap -Pn -sT -p 7070 --reason -oA scans/14-windows-anydesk-verification 192.168.60.1
+Nmap scan report for 192.168.60.1
+Host is up, received user-set (0.0045s latency).
+
+PORT     STATE SERVICE    REASON
+7070/tcp open  realserver syn-ack
+
+# Nmap done at Sun Nov 29 13:38:46 2026 -- 1 IP address (1 host up) scanned in 6.60 seconds

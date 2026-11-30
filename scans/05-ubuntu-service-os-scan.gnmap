@@ -1,0 +1,4 @@
+# Nmap 7.95 scan initiated Sun Nov 29 08:31:26 2026 as: /usr/lib/nmap/nmap -sS -sV -O -p 1-1000 -oA scans/05-ubuntu-service-os-scan 192.168.60.4
+Host: 192.168.60.4 ()	Status: Up
+Host: 192.168.60.4 ()	Ports: 22/open/tcp//ssh//OpenSSH 9.6p1 Ubuntu 3ubuntu13.20 (Ubuntu Linux; protocol 2.0)/, 80/open/tcp//http//Apache httpd 2.4.58 ((Ubuntu))/	Ignored State: closed (998)	OS: Linux 4.15 - 5.19|OpenWrt 21.02 (Linux 5.4)|MikroTik RouterOS 7.2 - 7.5 (Linux 5.6.3)	Seq Index: 257	IP ID Seq: All zeros
+# Nmap done at Sun Nov 29 08:31:41 2026 -- 1 IP address (1 host up) scanned in 14.96 seconds

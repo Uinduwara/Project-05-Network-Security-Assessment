@@ -1,0 +1,4 @@
+# Nmap 7.95 scan initiated Sun Nov 29 08:12:49 2026 as: /usr/lib/nmap/nmap --privileged -sT -p 1-1000,7070 -oA scans/04-windows-connect-scan 192.168.60.1
+Host: 192.168.60.1 ()	Status: Up
+Host: 192.168.60.1 ()	Ports: 7070/open/tcp//realserver///	Ignored State: filtered (1000)
+# Nmap done at Sun Nov 29 08:13:06 2026 -- 1 IP address (1 host up) scanned in 17.74 seconds
