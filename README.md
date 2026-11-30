@@ -140,7 +140,7 @@ Project-05-Network-Security-Assessment/
 ├── findings/
 │   └── security-findings-and-risk-matrix.md
 ├── reports/
-│   └── Network-Security-Assessment-Report_Project5.pdf
+│   └── Network-Security-Assessment-Report_P5.pdf
 ├── scans/
 └── screenshots/
 ```
